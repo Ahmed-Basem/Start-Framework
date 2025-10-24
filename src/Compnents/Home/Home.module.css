@@ -1,0 +1,13 @@
+/* .home.home-content {
+  position: relative;
+}
+
+.home.home-content.line::after {
+  content: "";
+  background-color: #fff;
+  height: 50%;
+  width: 50%;
+  position: absolute;
+  top: 200px;
+  left: 110px;
+} */
